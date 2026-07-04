@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans:  ['"Inter"', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        brown: {
+          50:  '#FFF8F2',
+          100: '#F0E4D8',
+          200: '#DFC4A8',
+          300: '#C49A6C',
+          400: '#A97040',
+          500: '#7A4822',
+          600: '#5C3010',
+          700: '#3D1F0D',
+          800: '#2D1506',
+          900: '#1A0800',
+        },
+        purple: {
+          50:  '#F5F0FF',
+          100: '#EDE8FF',
+          200: '#D4C8FF',
+          300: '#B09FFF',
+          400: '#8B6FE8',
+          500: '#6B3FA0',
+          600: '#4B2E8C',
+          700: '#3B1F7A',
+          800: '#2A1560',
+          900: '#1A0A40',
+        },
+        cream:   '#FFF8F2',
+        rose:    '#FDF0EC',
+        warmgray:'#F0EDEA',
+      },
+      backgroundImage: {
+        'hero-gradient': 'linear-gradient(105deg, rgba(255,248,242,0.85) 40%, rgba(255,235,210,0.5) 65%, transparent 100%)',
+        'warm-gradient': 'linear-gradient(135deg, #FFF5EB 0%, #FFF0E0 40%, #FDEBD0 100%)',
+      },
+      animation: {
+        'fade-up':    'fadeUp 0.5s ease both',
+        'fade-in':    'fadeIn 0.4s ease both',
+        'slide-in':   'slideIn 0.4s ease both',
+        'bounce-in':  'bounceIn 0.5s cubic-bezier(.34,1.56,.64,1)',
+        'pulse-dot':  'pulseDot 2s infinite',
+        'shimmer':    'shimmer 1.4s infinite',
+        'ticker':     'ticker 30s linear infinite',
+        'spin-slow':  'spin 0.8s linear infinite',
+      },
+      keyframes: {
+        fadeUp:    { from:{ opacity:0, transform:'translateY(20px)' }, to:{ opacity:1, transform:'translateY(0)' } },
+        fadeIn:    { from:{ opacity:0 }, to:{ opacity:1 } },
+        slideIn:   { from:{ opacity:0, transform:'translateX(20px)' }, to:{ opacity:1, transform:'translateX(0)' } },
+        bounceIn:  { from:{ transform:'scale(0)' }, to:{ transform:'scale(1)' } },
+        pulseDot:  { '0%,100%':{ opacity:1, transform:'scale(1)' }, '50%':{ opacity:0.4, transform:'scale(0.6)' } },
+        shimmer:   { '0%':{ backgroundPosition:'200% 0' }, '100%':{ backgroundPosition:'-200% 0' } },
+        ticker:    { '0%':{ transform:'translateX(100%)' }, '100%':{ transform:'translateX(-100%)' } },
+      },
+      boxShadow: {
+        'card':  '0 2px 16px rgba(61,31,13,0.08)',
+        'card-md':'0 4px 32px rgba(61,31,13,0.12)',
+        'card-lg':'0 8px 48px rgba(61,31,13,0.15)',
+        'purple':'0 4px 16px rgba(107,63,160,0.3)',
+        'brown': '0 4px 16px rgba(61,31,13,0.25)',
+      },
+    },
+  },
+  plugins: [],
+}
